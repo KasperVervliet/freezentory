@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/types.ts","./src/vite-env.d.ts","./src/components/additemform.tsx","./src/components/drawercard.tsx","./src/components/inventory.tsx","./src/components/itemrow.tsx","./src/hooks/useinventory.ts","./src/lib/supabase.ts","./vite.config.ts"],"version":"5.9.3"}
