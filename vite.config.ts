@@ -18,7 +18,12 @@ export default defineConfig(({ command }) => ({
         background_color: '#0f172a',
         display: 'standalone',
         orientation: 'portrait',
-        start_url: '/',
+        // Project Pages site lives under /freezentory/. Both must be absolute
+        // and match the deploy path — otherwise the installed PWA opens at "/"
+        // and hits GitHub's "no site here" 404.
+        id: '/freezentory/',
+        start_url: '/freezentory/',
+        scope: '/freezentory/',
         icons: [
           {
             src: 'pwa-192x192.png',
